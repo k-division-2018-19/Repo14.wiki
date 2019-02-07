@@ -1,0 +1,11 @@
+# Need statement:
+## "Game Machine"
+A new shopping mall which has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example, she is not very keen on that game machine.
+![](https://i.pinimg.com/736x/98/06/79/98067981dd4081310b4d89e4608873fe.jpg)
+![](https://static.seattletimes.com/wp-content/uploads/2013/02/2020298322-1560x0.jpg)
+
+### Introduction
+
+Game machine refers to any form of electronic machine or terminal on which games can be played. In context of casinos and arcades, not only in these but also in malls. It usually means a machine which players pay with coins or with the membership card in exchange for credits, which can be played on reel spin or the digital media(joy stick).
+A game machine typically found in public places like complexes, restaurants and amusements arcades[1].
+
