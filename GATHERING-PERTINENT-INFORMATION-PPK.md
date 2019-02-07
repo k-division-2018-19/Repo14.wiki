@@ -30,3 +30,6 @@ To get the adequate information for the relatd topic we can explore with the hel
 
 
 ### 4.	Components & sub-components  needed for our project?
+(1) Arduino Mega
+The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins , 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+![](https://wlba.files.wordpress.com/2011/04/arduino.jpg)
