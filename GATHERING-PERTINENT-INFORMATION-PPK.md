@@ -16,4 +16,17 @@ Game machine are different types:-
 
 ## Gathering Pertinent Information
 ### 1. What kind of information sources are to be searched?
-To get the adequate information for the relatd topic we can take the help of the YOUTUBE, WIKIPEDIA,etc
+To get the adequate information for the relatd topic we can explore with the help of the YOUTUBE, WIKIPEDIA,etc
+### 2. What are the existing problems?
+
+
+
+### 3. Have you gone through the DIY projects?
+
+
+
+
+
+
+
+### 4.	Components & sub-components  needed for our project?
