@@ -33,3 +33,6 @@ To get the adequate information for the relatd topic we can explore with the hel
 (1) Arduino Mega
 The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins , 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 ![](https://wlba.files.wordpress.com/2011/04/arduino.jpg)
+(2) Oled Display
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays.![](https://www.winstar.com.tw/uploads/photos/graphic-oled-display/WEG010008AB.jpg)
+
