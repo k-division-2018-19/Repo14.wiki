@@ -9,3 +9,6 @@ A new shopping mall which has opened in Hubballi is interested to have an innova
 Game machine refers to any form of electronic machine or terminal on which games can be played. In context of casinos and arcades, not only in these but also in malls. It usually means a machine which players pay with coins or with the membership card in exchange for credits, which can be played on reel spin or the digital media(joy stick).
 A game machine typically found in public places like complexes, restaurants and amusements arcades[1].
 
+## Gathering Pertinent Information
+### 1. What kind of information sources are to be searched?
+To get the adequate information for the relatd topic we can take the help of the YOUTUBE, WIKIPEDIA,etc
