@@ -8,6 +8,11 @@ A new shopping mall which has opened in Hubballi is interested to have an innova
 
 Game machine refers to any form of electronic machine or terminal on which games can be played. In context of casinos and arcades, not only in these but also in malls. It usually means a machine which players pay with coins or with the membership card in exchange for credits, which can be played on reel spin or the digital media(joy stick).
 A game machine typically found in public places like complexes, restaurants and amusements arcades[1].
+Game machine are different types:-
+1. Touch based arcade.
+2. Joy stich based.
+3. Steering based.
+4. Slot based.
 
 ## Gathering Pertinent Information
 ### 1. What kind of information sources are to be searched?
