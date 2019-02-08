@@ -7,7 +7,7 @@ A new shopping mall which has opened in Hubballi is interested to have an innova
 ### Introduction
 
 Game machine refers to any form of electronic machine or terminal on which games can be played. In context of casinos and arcades, not only in these but also in malls. It usually means a machine which players pay with coins or with the membership card in exchange for credits, which can be played on reel spin or the digital media(joy stick).
-A game machine typically found in public places like complexes, restaurants and amusements arcades[1].
+A game machine typically found in public places like complexes, restaurants and amusements arcades.
 Game machine are different types:-
 1. Touch based arcade.
 2. Joy stick based.
@@ -41,14 +41,14 @@ https://youtu.be/vBzW8UYAgOU
  
 ![](https://camo.githubusercontent.com/db3b6b271e1f2ebd013b1300e4fbf6315ddb12d6/68747470733a2f2f6861636b737465722e696d6769782e6e65742f75706c6f6164732f6174746163686d656e74732f3239383637302f464534525846344a323050364839412e4c415247452e6a70673f6175746f3d636f6d7072657373253243666f726d617426773d37343026683d353535266669743d6d6178)
 
-The display offers a resolution of 320x240 pixels and it comes as a shield which makes the connection with Arduino extremely easy. As we can see, the display uses almost all of the digital and analog pins of the Arduino Uno. When using this shield we are left with only 2 digital pins and 1 analog pin for our projects. Fortunately, the display works fine with the Arduino Mega as well, so we when we need more pins we can use the Arduino Mega instead of the Arduino Uno. Unfortunately this display does not work with the Arduino Due or the Wemos D1 ESP8266 board. Another advantage of the shield is that it offers a micro SD slot which is very easy to use[2].
+The display offers a resolution of 320x240 pixels and it comes as a shield which makes the connection with Arduino extremely easy. As we can see, the display uses almost all of the digital and analog pins of the Arduino Uno. When using this shield we are left with only 2 digital pins and 1 analog pin for our projects. Fortunately, the display works fine with the Arduino Mega as well, so we when we need more pins we can use the Arduino Mega instead of the Arduino Uno. Unfortunately this display does not work with the Arduino Due or the Wemos D1 ESP8266 board. Another advantage of the shield is that it offers a micro SD slot which is very easy to use.
 
 2.Joystick based game machine 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuP4wDFslQzV5dCETH2OpFDIXNEdNMVi-vDVVdrskhFsJ3NrGjhg)
 
 An arcade controller is a collective set of input devices designed primarily for in an arcade cabinet. A typical control set consist of a joystick and a number of push buttons.
-These devices are generally produced  under the assumption that they will be used in commercial settings such as in arcades where they may be heavily or roughly used. Joystick is a digital input device that it is designed to detect ,most of them have 8-way configuration, allowing the movement in the cardinal directions and the diagonals[3]. 
+These devices are generally produced  under the assumption that they will be used in commercial settings such as in arcades where they may be heavily or roughly used. Joystick is a digital input device that it is designed to detect ,most of them have 8-way configuration, allowing the movement in the cardinal directions and the diagonals. 
 
 3.Steering Wheel
 
@@ -73,7 +73,7 @@ shifters which mimic those of real vehicles, which may also use a clutch. Most w
 
 A slot machine , known variously as a fruit machine , puggy , the slots , poker machine , or simply slot , is a casino gambling machine with three or more reels which spin when a button is pushed.
 Slot machines are also known as one-armed bandits because they were originally operated by one lever on the side of the machine, as distinct from a button on the front panel, and because of their ability to leave the player impoverished or in debt, with bandit as a synonym for "thief". Many modern machines are still equipped with a legacy lever in addition to the button. 
-The "slot machine" term derives from the slots on the machine for inserting and retrieving coins.[4] "Fruit machine" comes from the traditional fruit images on the spinning reels, such as lemons and cherries
+The "slot machine" term derives from the slots on the machine for inserting and retrieving coins. "Fruit machine" comes from the traditional fruit images on the spinning reels, such as lemons and cherries
 
 
 ### 5..	Components & sub-components  needed for our project?
