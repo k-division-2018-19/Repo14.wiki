@@ -39,6 +39,8 @@ https://youtu.be/vBzW8UYAgOU
 ### 4.What direct solutions are available for the need statement given for you ?List all the solutions with images and brief description with proper citation.
 
 1.Touch based game machine 
+2.Joystick based game machine 
+
 
 
 
@@ -56,4 +58,5 @@ Based on Allegro’s A4988 micro stepping bipolar stepper motor driver. The driv
 A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a higher torque. The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
 ![](https://alexnld.com/wp-content/uploads/2017/12/4c0a03d7-a3a9-4e17-9d31-bb9311b757e0.jpg)
 
+Touch Gaming Machine
 
