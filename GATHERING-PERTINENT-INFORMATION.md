@@ -45,6 +45,7 @@ The display offers a resolution of 320x240 pixels and it comes as a shield which
 
 2.Joystick based game machine 
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuP4wDFslQzV5dCETH2OpFDIXNEdNMVi-vDVVdrskhFsJ3NrGjhg)
 
 An arcade controller is a collective set of input devices designed primarily for in an arcade cabinet. A typical control set consist of a joystick and a number of push buttons.
 These devices are generally produced  under the assumption that they will be used in commercial settings such as in arcades where they may be heavily or roughly used. Joystick is a digital input device that it is designed to detect ,most of them have 8-way configuration, allowing the movement in the cardinal directions and the diagonals. 
