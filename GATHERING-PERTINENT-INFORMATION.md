@@ -65,7 +65,12 @@ shifters which mimic those of real vehicles, which may also use a clutch. Most w
 
 4. Slot Machine
 
+
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0b/Liberty_bell.jpg)
+
+
+
+
 A slot machine , known variously as a fruit machine , puggy , the slots , poker machine , or simply slot , is a casino gambling machine with three or more reels which spin when a button is pushed.
 Slot machines are also known as one-armed bandits because they were originally operated by one lever on the side of the machine, as distinct from a button on the front panel, and because of their ability to leave the player impoverished or in debt, with bandit as a synonym for "thief". Many modern machines are still equipped with a legacy lever in addition to the button. 
 The "slot machine" term derives from the slots on the machine for inserting and retrieving coins.[4] "Fruit machine" comes from the traditional fruit images on the spinning reels, such as lemons and cherries
@@ -108,3 +113,5 @@ https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-ga
 https://youtu.be/IcIY2pWursc
 
 https://en.wikipedia.org/wiki/Arcade_Controller
+
+https://en.wikipedia.org/wiki/Slot_machine
