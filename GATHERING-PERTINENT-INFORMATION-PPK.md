@@ -18,18 +18,32 @@ Game machine are different types:-
 ### 1. What kind of information sources are to be searched?
 To get the adequate information for the related topic we can explore with the help of the YOUTUBE, WIKIPEDIA, etc
 ### 2. What are the existing problems?
-
+1.
 
 
 ### 3. Have you gone through the DIY projects?
 
+1.Arcade cabinet: 
+https://youtu.be/vBzW8UYAgOU
+
+2.Desktop arcade machine with Raspberry Pi3 and Retropie :
+ https://youtu.be/psWCmLwvWBE
+
+3.Pinball machine:
+[https://www.bing.com/videos/search?q=diy+on+game+machine&&view=detail&mid=AE6892141E507DD93F35AE6892141E507DD93F35&&FORM=VRDGAR](https://www.bing.com/videos/search?q=diy+on+game+machine&&view=detail&mid=AE6892141E507DD93F35AE6892141E507DD93F35&&FORM=VRDGAR)
+
+4. Mechanical slot machine:
+
+[https://www.bing.com/videos/search?q=diy+on+slot++game+machine&&view=detail&mid=BA7EA849043733A73F38BA7EA849043733A73F38&&FORM=VRDGAR](https://www.bing.com/videos/search?q=diy+on+slot++game+machine&&view=detail&mid=BA7EA849043733A73F38BA7EA849043733A73F38&&FORM=VRDGAR)
+
+### 4.What direct solutions are available for the need statement given for you ?List all the solutions with images and brief description with proper citation.
+
+1.Touch based game machine 
 
 
 
 
-
-
-### 4.	Components & sub-components  needed for our project?
+### 5..	Components & sub-components  needed for our project?
 (1) Arduino Mega
 The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins , 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 ![](https://wlba.files.wordpress.com/2011/04/arduino.jpg)
