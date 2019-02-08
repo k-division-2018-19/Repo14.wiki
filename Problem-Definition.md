@@ -56,11 +56,11 @@ Durability|1|1|****|2
 
 Rank the objective in order of decreasing value of importance and the list is 
 
-1.Machine should be highly Durable
+1.Machine should be highly Durable.
 
-2.Machine should have proper accessibility through verification 
+2.Machine should have proper accessibility through verification.
 
-3.Machine should support both online and offline gaming 
+3.Machine should support both online and offline gaming. 
 
 
 ### Problem Definition 1.1
