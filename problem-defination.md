@@ -59,3 +59,31 @@ Rank the objective in order of decreasing value of importance and the list is
 3.Machine should support both online and offline gaming 
 
 
+### Problem Defination 1.1
+
+Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.
+
+Identity Constrains
+
+
+1.Cost of machine should not exceed Rs 4,000
+
+2.LED or OLED display must be used.
+
+3.Demension must be 4 ft * 2 ft *2 ft
+
+### Problem Defination 1.2
+
+Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED.
+
+Establish Functions
+
+1.Multiplayer support.
+
+2.Touch screen operations.
+
+3.Support different type of controls.
+
+### Problem Defination 1.3
+
+Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED. It should be single or multiplayer machine with touch screen operation and support different type of controls.
