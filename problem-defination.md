@@ -30,11 +30,32 @@ sl no.|Oberservation and from Lit.survey|Requirements
 3.|Source of power supply| AC/DC 
 4.|Genre of the game| Retro or Classic 
 5.|Cost|3000-4000
-
-
-                              
-
  
 
 1.1Identity client's objective 
-sl no.|
+sl no.| Objective
+1.|Machine should highly Durable.
+2.|Machine should have proper accessibility.
+3.|Should support both online and offline gaming. 
+4.|Game should not be R'rated'.
+5.|Machine should be user friendly. 
+
+1.2 Prioritize the identified design objective 
+
+ Priority among various objective is set through a technique called Pair-wise Comparison Chart(PCC)
+
+Objectives|Mode|Access|Durability |Total
+-|-|-|-|-
+Mode|****|0|0|0
+Access|1|****|0|1
+Durability|1|1|****|2
+
+Rank the objective in order of decreasing value of importance and the list is 
+
+1.Machine should be highly Durable
+
+2.Machine should have proper accessibility through verification 
+
+3.Machine should support both online and offline gaming 
+
+
