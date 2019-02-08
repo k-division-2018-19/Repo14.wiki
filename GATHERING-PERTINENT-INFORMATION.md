@@ -87,3 +87,14 @@ A jump wire is an electrical wire, or group of them in a cable, with a connector
 
 ##Reference Links:
 
+https://www.youtube.com/watch?v=CqrQmQqpHXc
+
+https://www.youtube.com/watch?v=z-SvvIXsUL8
+
+https://en.wikipedia.org/wiki/The_Games_Machine
+
+https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=13
+
+https://youtu.be/IcIY2pWursc
+
+https://en.wikipedia.org/wiki/Arcade_Controller
