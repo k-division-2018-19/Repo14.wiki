@@ -1,5 +1,5 @@
 # Need statement:
-## "Game Machine"
+## Game Machine
 A new shopping mall which has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example, she is not very keen on that game machine.
 ![](https://i.pinimg.com/736x/98/06/79/98067981dd4081310b4d89e4608873fe.jpg)
 ![](https://static.seattletimes.com/wp-content/uploads/2013/02/2020298322-1560x0.jpg)
@@ -10,16 +10,15 @@ Game machine refers to any form of electronic machine or terminal on which games
 A game machine typically found in public places like complexes, restaurants and amusements arcades[1].
 Game machine are different types:-
 1. Touch based arcade.
-2. Joy stich based.
+2. Joy stick based.
 3. Steering based.
 4. Slot based.
 
 ## Gathering Pertinent Information
 ### 1. What kind of information sources are to be searched?
 To get the adequate information for the related topic we can explore with the help of the YOUTUBE, WIKIPEDIA, etc
-### 2. What are the existing problems?
-1.
-
+### 2. What are the existing solutions?
+Virtual Reality, Arcade are some of the existing gaming which can be used.
 
 ### 3. Have you gone through the DIY projects?
 
@@ -38,7 +37,12 @@ https://youtu.be/vBzW8UYAgOU
 
 ### 4.What direct solutions are available for the need statement given for you ?List all the solutions with images and brief description with proper citation.
 
-1.Touch based game machine 
+1.Touch based game machine
+ 
+![](https://camo.githubusercontent.com/db3b6b271e1f2ebd013b1300e4fbf6315ddb12d6/68747470733a2f2f6861636b737465722e696d6769782e6e65742f75706c6f6164732f6174746163686d656e74732f3239383637302f464534525846344a323050364839412e4c415247452e6a70673f6175746f3d636f6d7072657373253243666f726d617426773d37343026683d353535266669743d6d6178)
+
+The display offers a resolution of 320x240 pixels and it comes as a shield which makes the connection with Arduino extremely easy. As we can see, the display uses almost all of the digital and analog pins of the Arduino Uno. When using this shield we are left with only 2 digital pins and 1 analog pin for our projects. Fortunately, the display works fine with the Arduino Mega as well, so we when we need more pins we can use the Arduino Mega instead of the Arduino Uno. Unfortunately this display does not work with the Arduino Due or the Wemos D1 ESP8266 board. Another advantage of the shield is that it offers a micro SD slot which is very easy to use.
+
 2.Joystick based game machine 
 
 
@@ -58,5 +62,4 @@ Based on Allegro’s A4988 micro stepping bipolar stepper motor driver. The driv
 A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a higher torque. The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
 ![](https://alexnld.com/wp-content/uploads/2017/12/4c0a03d7-a3a9-4e17-9d31-bb9311b757e0.jpg)
 
-Touch Gaming Machine
 
