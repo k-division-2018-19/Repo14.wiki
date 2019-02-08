@@ -20,7 +20,7 @@ To get the adequate information for the related topic we can explore with the he
 ### 2. What are the existing solutions?
 Virtual Reality, Arcade are some of the existing gaming which can be used.
 
-### 3. Have you gone through the DIY projects?
+###3. Have you gone through the DIY projects?
 
 1.Arcade cabinet: 
 https://youtu.be/vBzW8UYAgOU
@@ -31,7 +31,7 @@ https://youtu.be/vBzW8UYAgOU
 3.Pinball machine:
 [https://www.bing.com/videos/search?q=diy+on+game+machine&&view=detail&mid=AE6892141E507DD93F35AE6892141E507DD93F35&&FORM=VRDGAR](https://www.bing.com/videos/search?q=diy+on+game+machine&&view=detail&mid=AE6892141E507DD93F35AE6892141E507DD93F35&&FORM=VRDGAR)
 
-4. Mechanical slot machine:
+4.Mechanical slot machine:
 
 [https://www.bing.com/videos/search?q=diy+on+slot++game+machine&&view=detail&mid=BA7EA849043733A73F38BA7EA849043733A73F38&&FORM=VRDGAR](https://www.bing.com/videos/search?q=diy+on+slot++game+machine&&view=detail&mid=BA7EA849043733A73F38BA7EA849043733A73F38&&FORM=VRDGAR)
 
@@ -59,11 +59,11 @@ A Racing wheel, essentially a larger version of a paddle, is used in most racing
  since Gran Trak 10 in 1974,[4] the first steering wheels for home systems appeared on fifth-generation consoles such as the PlayStation and
  Nintendo 64.Many are force feedback, designed to give the same feedback as would be experienced
  when driving a real car, but the realism of this depends on the game. They usually come with pedals to control the gas and brake. Shifting is taken
- care of in various ways including paddle shifting systems, simple stick shifters which are moved forward or back to change gears or more complex 
-shifters which mimic those of real vehicles, which may also use a clutch. Most wheels turn only 200 to 270 degrees lock-to-lock but some models, such
+ care of in various ways including paddle shifting systems, simple stick shiftier which are moved forward or back to change gears or more complex 
+shiftier which mimic those of real vehicles, which may also use a clutch. Most wheels turn only 200 to 270 degrees lock-to-lock but some models, such
  as the Logitech Driving Force Pro, Logitech G25 and Logitech G27 can turn 900 degrees, or 2.5 turns, lock-to-lock[4].
 
-4. Slot Machine
+4.Slot Machine
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0b/Liberty_bell.jpg)
@@ -76,17 +76,20 @@ Slot machines are also known as one-armed bandits because they were originally o
 The "slot machine" term derives from the slots on the machine for inserting and retrieving coins. "Fruit machine" comes from the traditional fruit images on the spinning reels, such as lemons and cherries
 
 
-### 5..	Components & sub-components  needed for our project?
+### 5. Components & sub-components  needed for our project?
+
 (1) Arduino Mega
-The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins , 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+The Arduino MEGA ADK is a micro controller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins , 16 analog inputs, 4 UARTs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 ![](https://wlba.files.wordpress.com/2011/04/arduino.jpg)
+
 (2) Oled Display
-OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays.![](https://www.winstar.com.tw/uploads/photos/graphic-oled-display/WEG010008AB.jpg)
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are immersive display that do not require a back light and so are thinner and more efficient than LCD displays.![](https://www.winstar.com.tw/uploads/photos/graphic-oled-display/WEG010008AB.jpg)
+
 (3) A4988 Stepper driver
-Based on Allegro’s A4988 micro stepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and over temperature protection, and five different micro step resolutions . It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow.
+Based on Allegro’s A4988 micro stepping bipolar stepper motor driver. The driver features adjustable current limiting, over current and over temperature protection, and five different micro step resolutions . It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow.
 ![](https://wonderfulengineering.com/wp-content/uploads/2016/03/10-Best-CNC-Motor-Controllers-7-610x610.jpg)
 (4) Nema17 stepper motor
-A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a higher torque. The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
+A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) face plate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a higher torque. The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
 ![](https://alexnld.com/wp-content/uploads/2017/12/4c0a03d7-a3a9-4e17-9d31-bb9311b757e0.jpg)
 
 (5)Jumper Wires:
