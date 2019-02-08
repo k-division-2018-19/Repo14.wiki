@@ -1,8 +1,10 @@
-MaDesigners:
+Designers:
 
-1.Clients: Pooja, Purushottam
+1.  Pooja Doddavannavar
+2.  Purushottam Kumar
+3.  Pratik P Ingale
+4.  Praveen P Kallapur
 
-2.Users:Pratik,Praveen
 
 Sl no.|Questions such as | This question helps the designer 
 -|-|-
