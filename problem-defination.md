@@ -1,4 +1,4 @@
-Designers:
+MaDesigners:
 
 1.Clients: Pooja, Purushottam
 
@@ -25,6 +25,12 @@ Sl no.|Questions such as | This question helps the designer
  
 sl no.|Oberservation and from Lit.survey|Requirements 
 -|-|-
+1.|Dimensions of machine so it could be easily installed| Display 12 inchs
+2.|Mode of playing| Online or Offline 
+3.|Source of power supply| AC/DC 
+4.|Genre of the game| Retro or Classic 
+5.|Cost|3000-4000
+
 
                               
 
