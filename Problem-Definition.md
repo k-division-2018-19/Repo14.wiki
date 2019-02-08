@@ -8,35 +8,35 @@ Designers:
 
 Sl no.|Questions such as | This question helps the designer 
 -|-|-
-01|What type of games should it include?|    objective                                  
-02|What should be the mode of playing?|      objective                               
-03|How should player access the game?|    objective  
-04|What should be source of power supply?|    objective                                 
-05|Is maintenance required?|   objective                                  
-06|What should be dimensions of gaming machine?|     constraint                                
-07|What is the max cost of machine?|    constraint             
-08|How many games should it include?|    constraint                             
-09|What type of display should be used?|    constraint                                
-10|Should it have auto play option?|     constraint                              
-11|Should it support multiplayer?|         function                          
-12|Should it have differnt type of controls?|   function              
-13|Should it support touchscreen operations?|    function                                
-14|Should it support VR(Virtual Reality)?|     function
+01|What type of games should it include?|    Objective                                  
+02|What should be the mode of playing?|      Objective                               
+03|How should player access the game?|    Objective  
+04|What should be source of power supply?|    Objective                                 
+05|Is maintenance required?| Objective                                  
+06|What should be dimensions of gaming machine?|     Constraint                                
+07|What is the max cost of machine?|    Constraint             
+08|How many games should it include?|    Constraint                             
+09|What type of display should be used?|  Constraint                                
+10|Should it have auto play option?|     Constraint                              
+11|Should it support multiplayer?|        Function                          
+12|Should it have different type of controls?|   Function              
+13|Should it support touchscreen operations?|    Function                                
+14|Should it support VR (Virtual Reality)?|     Function
 
 ## Obatin the information through basic survey and customer interaction and arrive at requirements
  
-sl no.|Oberservation and from Lit.survey|Requirements 
+Sl No.|Observation and from Lit.survey|Requirements 
 -|-|-
-1.|Dimensions of machine so it could be easily installed| Display 12 inchs
+1.|Dimensions of machine so it could be easily installed| Display 12 inch
 2.|Mode of playing| Online or Offline 
 3.|Source of power supply| AC/DC 
 4.|Genre of the game| Retro or Classic 
 5.|Cost|3000-4000
  
 
-1.1Identity client's objective 
+1.1 Identity client's objective 
 
-sl no.| Objective
+Sl No.| Objective
 -|-
 1.|Machine should highly Durable.
 2.|Machine should have proper accessibility.
@@ -63,7 +63,7 @@ Rank the objective in order of decreasing value of importance and the list is
 3.Machine should support both online and offline gaming 
 
 
-### Problem Defination 1.1
+### Problem Definition 1.1
 
 Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.
 
@@ -74,9 +74,9 @@ Identity Constrains
 
 2.LED or OLED display must be used.
 
-3.Demension must be 4 ft * 2 ft *2 ft
+3. Dimension must be 4 ft * 2 ft *2 ft
 
-### Problem Defination 1.2
+### Problem Definition Version 1.2
 
 Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED.
 
@@ -88,6 +88,6 @@ Establish Functions
 
 3.Support different type of controls.
 
-### Problem Defination 1.3
+### Problem Definition 1.3
 
 Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED. It should be single or multiplayer machine with touch screen operation and support different type of controls.
