@@ -1,4 +1,4 @@
-Designers:
+Designers:-
 
 1.  Pooja Doddavannavar
 2.  Purushottam Kumar
@@ -88,6 +88,6 @@ Establish Functions
 
 3.Support different type of controls.
 
-### Problem Definition 1.3
+### Problem Definition Version 1.3
 
 Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED. It should be single or multiplayer machine with touch screen operation and support different type of controls.
