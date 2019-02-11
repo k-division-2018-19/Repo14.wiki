@@ -35,25 +35,24 @@ Sl No.|Observation and from Lit.survey|Requirements
 5.|Cost|3000-4000
  
 
-1.1 Identity client's objective 
+<u><b>1.1 Identity client's objective </b></u>
 
 Sr No.| Objective
 -|-
 1.|Cost efficient.
 2.|Entertaining. 
-3.|Maintenance free.
-4.|User friendly. 
+3.|User friendly.
 
-1.2 Prioritize the identified design objective 
+
+<u><b>1.2 Prioritize the identified design objective </b></u>
 
  Priority among various objective is set through a technique called Pair-wise Comparison Chart(PCC)
 
-Objectives|Cost efficient|Entertainment|Maintenance Free|User Friendly|Total
--|-|-|-|-|-
-Cost efficient|****|0|1|0|1
-Entertainment|1|****|1|1|3
-Maintenance Free|0|0|****|0|0
-User Friendly|1|0|1|****|2
+Objectives|Cost efficient|Entertainment|User Friendly|Total
+-|-|-|-|-
+Cost efficient|****|1|0|1
+Entertainment|1|****|1|2
+User Friendly|1|0|****|1
 
 Rank the objective in order of decreasing value of importance and the list is 
 
@@ -63,7 +62,6 @@ Rank the objective in order of decreasing value of importance and the list is
 
 3.Cost efficient.
 
-4.Maintenance Free.
 
 
 
