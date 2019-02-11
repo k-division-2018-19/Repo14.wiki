@@ -13,17 +13,17 @@ Sl no.|Questions  |Answers| This question helps the designer
 03|What type of display should be used?|Monochromatic or multi-color|   Objective  
 04|What should be source of power supply?|AC/DC|  Objective                                 
 05|Is it maintenance free?|YES| Objective                                  
-06|What should be dimensions of gaming machine?|5" X 4"|     Constraint                                
+06|What should be weight of gaming machine?|Maximum 500g|     Constraint                                
 07|What is the max cost of machine?|Rs 4,000|    Constraint             
 08|How many games should it include?|One|    Constraint                             
 09|What type of display should be used?|TFT / LCD| Constraint                                
 10|What would be estimated time of manufacturing?|3-4 Months|     Constraint                              
-11|How should game play be?|1D/2D|        Function                          
+11|Should game play be 3D?|NO| Constraint                          
 12|Does it show score?|YES|   Function              
 13|Should it support pause and resume?|YES|   Function                                
 14|Should it save high score|YES|   Function
-15|Does it have a power button?|No|    Function
-
+15|Should it comment when the player scores high score?|YES|    Function
+16|How many chances should a player get for a play?|3|Function
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
  
 Sl No.|Observation and from Lit.survey|Requirements 
@@ -70,7 +70,7 @@ Rank the objective in order of decreasing value of importance and the list is
 ### Problem Definition 1.1
 <u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free.</b></u>
 
-Identity Constrains
+Identity Constraints
 
 
 1. Cost of machine should not exceed Rs 4,000
@@ -78,6 +78,8 @@ Identity Constrains
 2. TFT or LCD display must be used.
 
 3. Dimension must be 5" X 4"
+
+4. The display should not be 3D.
 
 
 
