@@ -73,9 +73,9 @@ Identity Constraints
 
 1. Cost of machine should not exceed Rs 4,000
 
-2. TFT or LCD display must be used.
+2. Weight must be less than 0.5 KG.
 
-3. Dimension must be 5" X 4"
+3. Dimension must be 5" X 4" X 3"
 
 4. The display should not be 3D.
 
@@ -83,7 +83,7 @@ Identity Constraints
 
 ### Problem Definition Version 1.2
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT / LCD display.</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" X 3" with weight less than 0.5 KG.</b></u>
 
 
 Establish Functions
@@ -96,4 +96,4 @@ Establish Functions
 
 ### Problem Definition Version 1.3
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT / LCD display.It should support pause and resume allowing 1D/2D motion and able to store high score.</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" X 3" with weight less than 0.5 KG.It should support pause and resume allowing 1D/2D motion and able to store high score.</b></u>
