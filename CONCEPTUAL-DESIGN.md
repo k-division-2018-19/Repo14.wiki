@@ -7,9 +7,9 @@ PROBLEM DEFINITION VERSION 1.3
 
 | SI.No | INPUT | OUTPUT |
 -|-|-|
-| 1. | Electrical Energy | L |
+| 1. |  |  |
 | 2. |    |  |
-| 3. | Data | Notification |
+| 3. |  | |
 
 
 
