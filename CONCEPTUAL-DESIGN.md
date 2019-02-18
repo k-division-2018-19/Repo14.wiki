@@ -72,3 +72,4 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Design Idea 4:
 
+![](https://user-images.githubusercontent.com/46964326/52967339-cc479180-33cf-11e9-8f39-e23380e652c4.jpeg)
