@@ -19,9 +19,9 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Main Functions of a System:
 
-1. 
-2. 
-3. 
+1. Game Booting.
+2. Game Play.
+3. Save High score.
 
 ## User Interaction and System Behavior Table :                                                                                          
                                         
@@ -57,18 +57,17 @@ PROBLEM DEFINITION VERSION 1.3
 
 
 
-##  Morphological Chart :  
+##  Morphological Chart :  cor 
 
 
 
 
 
-|Sr No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|                                                               
--|-|-|-|-|-                                                    
-|1.|||||                                             
-|2.|||||                                                                  
-|3.||||| |                                                           
-|4.|||||  |                                                             
+|Sr No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|                                                            
+-|-|-|-|-|            
+1.|Game Play|LCD Screen|TFT Screen|Audio|                                            
+2.|Controlling|Touch|Joystick|Buttons|                                                               
+3.|Score Indication & Saving|Text|Bonus Audio|Theme Change|                                                                                                                       
 
 ## Concept Design :
 
