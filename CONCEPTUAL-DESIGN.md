@@ -56,18 +56,19 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Design Idea 1:
 
-![](https://user-images.githubusercontent.com/46964326/52965541-0b271880-33cb-11e9-9ec8-3574ca8d6ca8.jpeg)
+![](https://user-images.githubusercontent.com/46964326/52966705-f730e600-33cd-11e9-94c9-e49711eed39c.jpeg)
 
 
 ## Design Idea 2:
 
-![](https://user-images.githubusercontent.com/46964326/52965733-8e486e80-33cb-11e9-98c4-4b09a654d966.jpeg)
+![](https://user-images.githubusercontent.com/46964326/52966710-f8faa980-33cd-11e9-95e1-7c530af8334b.jpeg)
 
 
 
 ## Design Idea 3:
 
-![](https://user-images.githubusercontent.com/46964326/52965742-930d2280-33cb-11e9-8d08-2118c8079d1f.jpeg)
+![](https://user-images.githubusercontent.com/46964326/52966730-044dd500-33ce-11e9-8031-c0ba630bd540.jpeg)
 
 
 ## Design Idea 4:
+
