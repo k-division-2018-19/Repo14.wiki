@@ -5,7 +5,6 @@ PROBLEM DEFINITION VERSION 1.3
 
 
 ## Black Box Representation
-  
 
 
 
