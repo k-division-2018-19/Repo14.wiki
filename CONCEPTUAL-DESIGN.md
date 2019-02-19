@@ -49,20 +49,19 @@ PROBLEM DEFINITION VERSION 1.3
 2.|Controlling|Touch|Joystick|Buttons|                                                               
 3.|Score Indication & Saving|Text|Bonus Audio|Theme Change|                                                                                                                       
 
-## Concept Design :
+## Concept Design 
 
 
 
 
 ## Design Idea 1:
 
-![](https://user-images.githubusercontent.com/46964326/52966705-f730e600-33cd-11e9-94c9-e49711eed39c.jpeg)
+![](https://user-images.githubusercontent.com/47115828/53000183-d0b28f80-344d-11e9-8a0c-b50ca3ce86cb.jpg)
 
 
 ## Design Idea 2:
 
-![](https://user-images.githubusercontent.com/46964326/52966710-f8faa980-33cd-11e9-95e1-7c530af8334b.jpeg)
-
+![](https://user-images.githubusercontent.com/47115828/53000241-ec1d9a80-344d-11e9-9440-8052eaf517bb.jpg)
 
 
 ## Design Idea 3:
