@@ -12,9 +12,9 @@ PROBLEM DEFINITION VERSION 1.3
 
 | Sr No. | INPUT | OUTPUT |
 -|-|-|
-| 1 | Electricity | Light Energy |
-| 2 |  |  |
-| 3 |  | |
+| 1 | Electricity | Screen Display |
+| 2 | Data(CODE) |Game Process  |
+| 3 |Manual Input| Game Play  |
 
 
 
