@@ -50,9 +50,39 @@ Design No.|Objective|Score|Justification
 ![](https://user-images.githubusercontent.com/47115828/53000241-ec1d9a80-344d-11e9-9440-8052eaf517bb.jpg)
 
 
-# List of Design
+# List of Subsystems
 Sr No.|Sub System 
 -|-
 1|Processing
 2|Display
 3|Control
+
+#System Interaction Table 
+System Interaction 1
+
+<br>|Subsystem 2|Subsystem 3
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |YES     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES     
+
+System Interaction 2 
+
+<br>|Subsystem 1|Subsystem 3
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |NO     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES        
+
+System Interaction 3 
+
+<br>|Subsystem 1|Subsystem 2
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |NO     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES        
+    
+ 
