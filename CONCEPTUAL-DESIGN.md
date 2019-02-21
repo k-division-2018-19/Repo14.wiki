@@ -31,10 +31,9 @@ PROBLEM DEFINITION VERSION 1.3
 ![](https://user-images.githubusercontent.com/46964326/52965086-03b33f80-33ca-11e9-8d47-3b78ef0571d6.jpeg)
 
 
-## Glass Box Representation : ##
+## Glass Box Representation : 
 
-
-![](https://user-images.githubusercontent.com/46964326/52965490-f5b1ee80-33ca-11e9-9975-5da50f6fcd94.jpeg)
+![](https://user-images.githubusercontent.com/47115828/53155657-8531ea00-35e3-11e9-85b1-8da11ee55311.png)
 
 
 ##  Morphological Chart : 
