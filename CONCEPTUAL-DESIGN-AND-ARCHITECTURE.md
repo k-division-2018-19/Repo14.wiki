@@ -29,20 +29,21 @@ Design No.|Objective|Score|Justification
  -|Form Factor|D|
  -|Portability|D|
 2|Entertainment|0|
- -|User Friendly|10|
- -|Cost|4|
- -|Form Factor|6|
- -|Portability|2|
+ -|User Friendly|10|It has basic 4 directional buttons.
+ -|Cost|4|It does not have any expensive parts.
+ -|Form Factor|6|Buttons preferred over touchscreen for gaming.
+ -|Portability|2|It can carried in pocket.
 3|Entertainment|0|
- -|User Friendly|5|
- -|Cost|4|
+ -|User Friendly|5|It has lever and buttons for controlling.
+ -|Cost|-4|
  -|Form Factor|-3|
- -|Portability|-3|
+ -|Portability|-2|
 4|Entertainment|0|
  -|User Friendly|-5|
  -|Cost|-8|
  -|Form Factor|3|
  -|Portability|-4|
+
 
 # Selected Design
 
