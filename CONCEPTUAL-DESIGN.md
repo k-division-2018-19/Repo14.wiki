@@ -56,8 +56,7 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Design Idea 1:
 
-![](https://user-images.githubusercontent.com/47115828/53000183-d0b28f80-344d-11e9-8a0c-b50ca3ce86cb.jpg)
-
+![](https://user-images.githubusercontent.com/47115828/53149028-8575b980-35d2-11e9-95a2-2c1e8032f347.jpg)
 
 ## Design Idea 2:
 
