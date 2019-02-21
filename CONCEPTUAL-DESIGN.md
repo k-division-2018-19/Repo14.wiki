@@ -33,8 +33,7 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Glass Box Representation : 
 
-![](https://user-images.githubusercontent.com/47115828/53155657-8531ea00-35e3-11e9-85b1-8da11ee55311.png)
-
+![](https://user-images.githubusercontent.com/47115828/53156587-b90e0f00-35e5-11e9-914c-bdf2fb04a312.png)
 
 ##  Morphological Chart : 
 
