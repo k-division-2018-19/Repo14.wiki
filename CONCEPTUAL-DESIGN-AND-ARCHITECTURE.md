@@ -46,6 +46,8 @@ Design No.|Objective|Score|Justification
 
 # Selected Design
 
+![](https://user-images.githubusercontent.com/47115828/53000241-ec1d9a80-344d-11e9-9440-8052eaf517bb.jpg)
+
 
 # List of Design
 Sr No.|Sub System 
