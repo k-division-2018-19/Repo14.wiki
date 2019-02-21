@@ -35,14 +35,14 @@ Design No.|Objective|Score|Justification
  -|Portability|2|It can carried in pocket.
 3|Entertainment|0|
  -|User Friendly|5|It has lever and buttons for controlling.
- -|Cost|-4|
- -|Form Factor|-3|
- -|Portability|-2|
+ -|Cost|-4| It is more costly then the datum
+ -|Form Factor|-3| It has lever and buttons for controlling.
+ -|Portability|-2| It cannot be carried from one place to another
 4|Entertainment|0|
- -|User Friendly|-5|
- -|Cost|-8|
- -|Form Factor|3|
- -|Portability|-4|
+ -|User Friendly|-5|Its has many controls so it may confuse the user 
+ -|Cost|-8| It has expensive components
+ -|Form Factor|3|Buttons preferred over touchscreen for gaming.
+ -|Portability|-4|It is sensitive to be carried from one place to another
 
 
 # Selected Design
