@@ -101,3 +101,8 @@ Spatial Interaction|   YES | YES
 
 ![](https://user-images.githubusercontent.com/47115828/53158170-0344bf80-35e9-11e9-9bbf-6bb1a1c487b5.png)
  
+
+### Functional tree V/S Component Hierarchy 
+
+
+![](https://user-images.githubusercontent.com/47115828/53234792-58023c00-36b6-11e9-8e7d-5e19211f5a5e.png)
