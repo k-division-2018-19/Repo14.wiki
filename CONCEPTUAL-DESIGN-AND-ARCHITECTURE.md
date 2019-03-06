@@ -32,17 +32,17 @@ Design No.|Objective|Score|Justification
  -|User Friendly|10|It has basic 4 directional buttons.
  -|Cost|4|It does not have any expensive parts.
  -|Form Factor|6|Buttons preferred over touchscreen for gaming.
- -|Portability|2|It can carried in pocket.
+ -|Portability|0|
 3|Entertainment|0|
  -|User Friendly|5|It has lever and buttons for controlling.
  -|Cost|-4| It is more costly then the datum
  -|Form Factor|-3| It has lever and buttons for controlling.
- -|Portability|-2| It cannot be carried from one place to another
+ -|Portability|0|
 4|Entertainment|0|
  -|User Friendly|-5|Its has many controls so it may confuse the user 
  -|Cost|-8| It has expensive components
  -|Form Factor|3|Buttons preferred over touchscreen for gaming.
- -|Portability|-4|It is sensitive to be carried from one place to another
+ -|Portability| |
 
 
 # Selected Design
