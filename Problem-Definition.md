@@ -13,25 +13,26 @@ Sl no.|Questions  |Answers| This question helps the designer
 03|What type of display should be used?|Monochromatic or multi-color|   Objective  
 04|What should be source of power supply?|AC/DC|  Objective                                 
 05|Is it maintenance free?|YES| Objective                                  
-06|What should be weight of gaming machine?|Maximum 500g|     Constraint                                
+06|What should be weight of gaming machine?|Maximum 5 kg |     Constraint                                
 07|What is the max cost of machine?|Rs 4,000|    Constraint             
 08|How many games should it include?|One|    Constraint                             
-09|What type of display should be used?|TFT / LCD| Constraint                                
+09|What type of ball should be used?|Plastic | Constraint                                
 10|What would be estimated time of manufacturing?|3-4 Months|     Constraint                              
-11|Should game play be 3D?|NO| Constraint                          
+11|Should game play support multiplayer? |NO| Constraint                          
 12|Does it show score?|YES|   Function              
-13|Should it support pause and resume?|YES|   Function                                
-14|Should it save high score|YES|   Function
+13|Should it support pause and resume?|NO|   Function                                
+14|Should it save high score|YES|  Function
 15|Should it comment when the player scores high score?|YES|    Function
-16|How many chances should a player get for a play?|3|Function
+16|How many chances should a player get for a play?|1|Function
+
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
  
 Sl No.|Observation and from Lit.survey|Requirements 
 -|-|-
-1.|Dimensions| 5" X 4"
-2.|Display Unit|LCD / TFT 
+1.|Dimensions| 15" X 6" X 10"
+2.|Display Unit|LCD 
 3.|Source of power supply| AC/DC 
-4.|Display Type| Mono/Multi color 
+4.|Ball Used| Plastic
 5.|Cost|3000-4000
  
 
@@ -73,17 +74,15 @@ Identity Constraints
 
 1. Cost of machine should not exceed Rs 4,000
 
-2. Weight must be less than 0.5 KG.
+2. Weight must be less than 5 KG.
 
-3. Dimension must be 5" X 4" X 3"
-
-4. The display should not be 3D.
+3. Dimension must be 15" X 6" X 10"
 
 
 
 ### Problem Definition Version 1.2
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" X 3" with weight less than 0.5 KG.</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 15" X 6" X 10" with weight less than 5 KG.</b></u>
 
 
 Establish Functions
