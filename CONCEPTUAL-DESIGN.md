@@ -6,8 +6,6 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Black Box Representation
 
-![](https://user-images.githubusercontent.com/46964326/52965080-001fb880-33ca-11e9-9d8f-6acc1cdafb02.jpeg)
-
 
 
 | Sr No. | INPUT | OUTPUT |
