@@ -15,10 +15,10 @@ Entertainment|9|Datum|0|0|0
 User Friendly|5|Datum|++|+|-
 Cost|4|Datum|+|-|--
 Form Factor|3|Datum|++|-|+
-Portability|2|Datum|+|-|--
-(+) Score| |0|22|5|3
-(-) Score| |0|0|9|16
-Total Score| |0|22|-4|-13
+Portability|2|Datum|0|0|0
+(+) Score| |0|20|5|3
+(-) Score| |0|0|7|13
+Total Score| |0|20|-2|-10
 
 # Justification of PUGH Chart
 Design No.|Objective|Score|Justification
