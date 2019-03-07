@@ -99,7 +99,7 @@ Spatial Interaction|   YES | YES
 
 # CLUSTERING OF SUBSYSTEMS
 
-![](https://user-images.githubusercontent.com/47115828/53158170-0344bf80-35e9-11e9-9bbf-6bb1a1c487b5.png)
+
  
 
 ### Functional tree V/S Component Hierarchy 
