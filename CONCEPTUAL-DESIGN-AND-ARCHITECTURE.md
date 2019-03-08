@@ -47,7 +47,7 @@ Design No.|Objective|Score|Justification
 
 # Selected Design
 
-![](https://user-images.githubusercontent.com/47115828/53000241-ec1d9a80-344d-11e9-9440-8052eaf517bb.jpg)
+![]()
 
 
 # List of Subsystems
@@ -57,7 +57,7 @@ Sr No.|Sub System
 2|Display
 3|Control
 
-##System Interaction Table
+# System Interaction Table
 
  
 System Interaction 1
@@ -66,10 +66,9 @@ System Interaction 1
 -|-|-
 Energy interaction|NO     |NO     
 Data Interaction  |YES     |YES     
-Material Interaction|   NO|NO        
-Spatial Interaction|   YES | YES  
- ###  JUSTIFICATION
- System one activates both the other subsystem.All the subsystems are interconnected.  
+Material Interaction|   NO| YES       
+Spatial Interaction|   NO | NO 
+ ###  JUSTIFICATION:System one activates both the other subsystem.Ball is fed into game. 
    
 
 System Interaction 2 
@@ -81,8 +80,7 @@ Data Interaction  |NO     |YES
 Material Interaction|   NO|NO        
 Spatial Interaction|   YES | YES
         
- ### JUSTIFICATION
- System two feeds the data to third subsystem i.e controlling  based upon game play. All the subsystems are interconnected.  
+ ### JUSTIFICATION: Score is calculated until ball is dropped. 
    
 
 
@@ -96,13 +94,12 @@ Material Interaction|   NO|NO
 Spatial Interaction|   YES | YES        
     
  
-### JUSTIFICATION
- System three feeds back  the data to second  subsystem i.e display  based upon game play. All the subsystems are interconnected .
+### JUSTIFICATION: Displays score when ball is dropped.
 
 # CLUSTERING OF SUBSYSTEMS
 
 
-![](![2019-03-07 4](https://user-images.githubusercontent.com/47117903/53979402-c07bff00-4133-11e9-86d0-399c0cff25e4.png))
+![2019-03-07 4](https://user-images.githubusercontent.com/47117903/53979402-c07bff00-4133-11e9-86d0-399c0cff25e4.png)
 
  
 
