@@ -39,10 +39,10 @@ Design No.|Objective|Score|Justification
  -|Form Factor|-3| It has lever and buttons for controlling.
  -|Portability|0|
 4|Entertainment|0|
- -|User Friendly|-5|Its has many controls so it may confuse the user 
+ -|User Friendly|-5|Difficult to restart. 
  -|Cost|-8| It has expensive components
  -|Form Factor|3|Buttons preferred over touchscreen for gaming.
- -|Portability| |
+ -|Portability|0|
 
 
 # Selected Design
