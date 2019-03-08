@@ -52,7 +52,7 @@ PROBLEM DEFINITION VERSION 1.3
 
 ### Design Idea 1:
 
-![](https://user-images.githubusercontent.com/46964326/54041990-1e215180-41ef-11e9-982d-08e32db0afa5.jpg)
+![](https://user-images.githubusercontent.com/46964326/54041786-98050b00-41ee-11e9-9b85-70681fedf62c.jpg)
 
 ### Design Idea 2:
 
@@ -66,4 +66,4 @@ PROBLEM DEFINITION VERSION 1.3
 
 ### Design Idea 4:
 
-![](https://user-images.githubusercontent.com/46964326/54041786-98050b00-41ee-11e9-9b85-70681fedf62c.jpg)
+![](https://user-images.githubusercontent.com/46964326/54041990-1e215180-41ef-11e9-982d-08e32db0afa5.jpg)
