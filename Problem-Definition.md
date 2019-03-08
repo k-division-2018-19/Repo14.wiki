@@ -2,8 +2,8 @@ Designers:-
 
 1.  Pratik P Ingale. 
 2.  Pooja Doddavannavar.
-3.  Purushottam Kumar.
-4.  Praveen P Kallapur.
+3.  Praveen P Kallapur.
+4.  Purushottam Kumar.
 
 
 Sl no.|Questions  |Answers| This question helps the designer 
@@ -16,18 +16,17 @@ Sl no.|Questions  |Answers| This question helps the designer
 06|What should be weight of gaming machine?|Maximum 5 kg |     Constraint                                
 07|What is the max cost of machine?|Rs 4,000|    Constraint             
 08|How many games should it include?|One|    Constraint                             
-09|What type of ball should be used?|Plastic | Constraint                                
+09|What type of material should be used?|Plastic | Constraint                                
 10|What would be estimated time of manufacturing?|3-4 Months|     Constraint                              
-11|Should game play support multiplayer? |NO| Constraint                          
+11|Do game support multiplayer? |NO| Constraint                          
 12|Does it show score?|YES|   Function              
 13|Should it support pause and resume?|NO|   Function                                
-14|Should it save high score|YES|  Function
-15|Should it comment when the player scores high score?|YES|    Function
-16|How many chances should a player get for a play?|1|Function
+14|Should it store high score?|NO|    Function
+15|How many chances should a player get?|1|Function
 
-## Obtain the information through basic survey and customer interaction and arrive at requirements
+## System Requirements
  
-Sl No.|Observation and from Lit.survey|Requirements 
+Sr No.|Observation|Requirements 
 -|-|-
 1.|Dimensions| 15" X 6" X 10"
 2.|Display Unit|LCD 
@@ -36,7 +35,7 @@ Sl No.|Observation and from Lit.survey|Requirements
 5.|Cost|3000-4000
  
 
-<u><b>1.1 Identity client's objective </b></u>
+<u><b>1.1 Client's objective </b></u>
 
 Sr No.| Objective
 -|-
@@ -45,9 +44,8 @@ Sr No.| Objective
 3.|User friendly.
 
 
-<u><b>1.2 Prioritize the identified design objective </b></u>
+<u><b>1.2 Prioritized objectives</b></u>
 
- Priority among various objective is set through a technique called Pair-wise Comparison Chart(PCC)
 
 Objectives|Cost efficient|Entertainment|User Friendly|Total
 -|-|-|-|-
@@ -55,7 +53,7 @@ Cost efficient|****|1|0|1
 Entertainment|1|****|1|2
 User Friendly|1|0|****|1
 
-Rank the objective in order of decreasing value of importance and the list is 
+Rank of objective in order of decreasing value of importance
 
 1.Entertainment.
 
@@ -91,8 +89,8 @@ Establish Functions
 
 2. Bounce the ball.
 
-3. Save high score.
+3. Show score.
 
 ### Problem Definition Version 1.3
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 15" X 6" X 10" with weight less than 5 KG. It should control the plate and bounce the ball and save high score(time).</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 15" X 6" X 10" with weight less than 5 KG. It should control the plate and bounce the ball and store score(time).</b></u>
