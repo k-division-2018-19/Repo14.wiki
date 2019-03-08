@@ -18,9 +18,9 @@ PROBLEM DEFINITION VERSION 1.3
 
 ## Main Functions of a System:
 
-1. Game Booting.
-2. Game Play.
-3. Save High score.
+1. Game Processing.
+2. Controlling system.
+3. Display Score System.
 
                                                                        
 
