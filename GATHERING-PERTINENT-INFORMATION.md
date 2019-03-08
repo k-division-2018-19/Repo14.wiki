@@ -1,4 +1,4 @@
-# Need statement:
+# Need statement
 ## Game Machine
 A new shopping mall which has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example, she is not very keen on that game machine.
 ![](https://i.pinimg.com/736x/98/06/79/98067981dd4081310b4d89e4608873fe.jpg)
