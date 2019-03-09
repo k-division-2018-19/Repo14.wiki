@@ -56,8 +56,6 @@ PROBLEM DEFINITION VERSION 1.3
 
 ### Design Idea 2:
 
-![]()
-
 
 
 ### Design Idea 3:
