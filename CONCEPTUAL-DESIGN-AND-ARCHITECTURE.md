@@ -47,7 +47,8 @@ Design No.|Objective|Score|Justification
 
 # Selected Design
 
-![New Doc 2019-03-09 12 14 38_2](https://user-images.githubusercontent.com/47117903/54067559-63816580-4267-11e9-82bd-f5c654b6db5b.jpg)
+![](https://user-images.githubusercontent.com/47115828/56610822-04688c00-662e-11e9-8fa2-90acbf5ff5af.jpg)
+
 
 # List of Subsystems
 Sr No.|Sub System 
