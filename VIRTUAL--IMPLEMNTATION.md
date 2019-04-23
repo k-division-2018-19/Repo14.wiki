@@ -9,3 +9,17 @@
 
 ### CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/47115828/56608730-172c9200-6629-11e9-9362-2cd8d4168c0e.jpeg)
+
+# SUBSYSTEM 2
+## Ball Balancer
+
+### 3D MODEL
+
+
+
+### FLOW CHART
+![](https://user-images.githubusercontent.com/47115828/56608996-b3569900-6629-11e9-969a-12aff47eaff2.jpeg)
+
+
+### CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/47115828/56608961-9ae67e80-6629-11e9-88bb-45a239be98d0.jpeg)
