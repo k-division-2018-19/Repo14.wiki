@@ -23,3 +23,15 @@
 
 ### CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/47115828/56608961-9ae67e80-6629-11e9-88bb-45a239be98d0.jpeg)
+
+
+# SUBSYSTEM 3
+## ENDGAME
+
+### 3D MODEL
+
+### FLOW CHART
+![](https://user-images.githubusercontent.com/47115828/56609273-4b548280-662a-11e9-88d9-c65eb8a4098b.jpeg)
+
+### CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/47115828/56609300-5dcebc00-662a-11e9-8690-d67ede500e42.jpeg)
