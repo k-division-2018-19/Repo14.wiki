@@ -54,35 +54,60 @@ void loop()
   switch(ch)
   {
     case 1:
+
     Serial.println("Right");
+
     for (pos = 0; pos <= 45; pos += 1)
+
         { // goes from 0 degrees to 45 degrees
+
         // in steps of 1 degree
+
         myservo.write(pos);              // tell servo to go to position in variable 'pos'
+
         delay(5);                       // waits 15ms for the servo to reach the position
+
         }
         for (pos = 45; pos >= 0; pos -= 1 ) 
+
         { // goes from 45 degrees to 0 degrees
+
         myservo.write(pos);              // tell servo to go to position in variable 'pos'
+
         delay(5);                       // waits 15ms for the servo to reach the position
+
         }
+
      break;
 
      case 2:
+
      Serial.println("Left");
+
      for (pos1 = 45; pos1 >= 0; pos1 -= 1 ) 
+
         { // goes from 45 degrees to 0 degrees
+
         myservo1.write(pos1);              // tell servo to go to position in variable 'pos'
+
         delay(5);                       // waits 15ms for the servo to reach the position
+
         }
+
         for (pos1 = 0; pos1 <= 45; pos1 += 1)
+
         { // goes from 0 degrees to 45 degrees
+
           // in steps of 1 degree
+
          myservo1.write(pos1);              // tell servo to go to position in variable 'pos'
+
          delay(5);                       // waits 15ms for the servo to reach the position
         }
+
         break;
   }
   digitalWrite(right,HIGH);
+
   digitalWrite(left,HIGH);
 }
