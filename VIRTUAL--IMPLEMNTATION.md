@@ -33,7 +33,8 @@
 
 ![](https://user-images.githubusercontent.com/47115828/56750829-40bcf900-67a2-11e9-987f-4c1bf30a34ca.png)
 
-      ![2019-05-01 (3)](https://user-images.githubusercontent.com/47117903/57007748-9fea9580-6c08-11e9-98fe-82b6dad51b30.png)
+
+![2019-05-01 (3)](https://user-images.githubusercontent.com/47117903/57007748-9fea9580-6c08-11e9-98fe-82b6dad51b30.png)
                                
 
 ### FLOW CHART
