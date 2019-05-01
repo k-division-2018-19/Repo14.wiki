@@ -45,3 +45,5 @@
 
 
 ### BILL OF MATERIALS
+
+![2019-05-01 (3)](https://user-images.githubusercontent.com/47117903/57007922-ce1ca500-6c09-11e9-9f8d-08a21d594296.png)
