@@ -42,3 +42,6 @@
 
 ### CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/47115828/56609300-5dcebc00-662a-11e9-8690-d67ede500e42.jpeg)
+
+
+### BILL OF MATERIALS
