@@ -30,29 +30,49 @@ Servo myservo,myservo1;
 int pos = 0,pos1=45; 
 
 void setup() 
+
 {
+
   // put your setup code here, to run once:
+
   Serial.begin(9600);
+
   pinMode(right,INPUT);
+
   pinMode(left,INPUT);
+
   pinMode(ir,INPUT);
+
   myservo.attach(mright);
+
   myservo1.attach(mleft);
- 
-}
+
+ }
 
 void loop() 
+
 {
+
   // put your main code here, to run repeatedly:
+
   int ch=0;
+
   R=digitalRead(right);
+
   L=digitalRead(left);
+
   if(R==LOW)
+
         ch=1;
+
   if(L==LOW)
+
         ch=2;
+
   switch(ch)
+
   {
+
     case 1:
 
     Serial.println("Right");
