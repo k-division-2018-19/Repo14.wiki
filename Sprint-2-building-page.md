@@ -18,12 +18,17 @@ Sprint 2 included fabrication of the plates controlling the ball. These plates w
 
 
 #include <Servo.h>
+
 const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
 
 const int ir=7,right=9,left=33,mright=45,mleft=51;
+
 int b=0,R,L;
+
 Servo myservo,myservo1;
+
 int pos = 0,pos1=45; 
+
 void setup() 
 {
   // put your setup code here, to run once:
