@@ -1,5 +1,5 @@
 # Sub system name
-## INITIALIZATION 
+## Initialization 
 ### Virtual implementation
 ![56611059-8f498680-662e-11e9-9232-7c8a205c49ef](https://user-images.githubusercontent.com/47117903/56684665-d185cd00-66ed-11e9-831f-50255da22446.png)
 # Fabrication plan
@@ -16,14 +16,17 @@ Thereby also with score calculating unit soon after the start button is pressed.
 
 Servo myservo; 
 
-int pos = 0;   
+int pos = 0; 
+  
 void setup()
+
 {
   myservo.attach(9);  
 }
 
 void loop() 
 {
+
   for (pos = 0; pos <= 180; pos += 1)
  {
     myservo.write(pos);            
@@ -36,4 +39,4 @@ void loop()
  }
 
 }
-# Built Sub system photo
+## Built Sub system photo
