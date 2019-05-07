@@ -64,6 +64,7 @@ void loop()
       lcd.print(score);
 
     }
+
    else
 
      b++;
