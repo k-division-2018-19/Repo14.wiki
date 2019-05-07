@@ -29,7 +29,7 @@
 ## ENDGAME
 
 ### 3D MODEL
-                                            ### Front View
+                                                   Front View
 
 ![](https://user-images.githubusercontent.com/47115828/56750829-40bcf900-67a2-11e9-987f-4c1bf30a34ca.png)
 
